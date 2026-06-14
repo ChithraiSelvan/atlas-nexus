@@ -1,0 +1,16 @@
+.env
+.env.local
+
+venv/
+__pycache__/
+*.pyc
+
+node_modules/
+frontend/node_modules/
+
+datasets/*.csv
+datasets/*.xlsx
+datasets/*.json
+
+.DS_Store
+*.log
